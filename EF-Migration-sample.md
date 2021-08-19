@@ -17,3 +17,8 @@ Para revertir un cambio y volver a una migración anterior:
 ```
 dotnet ef database update <nombre_migración_previa> -c DarwoftMarketContext -s ../pil-backend-darwoft
 ```
+
+Para revertir todas las migraciones:
+```
+ dotnet ef database update 0 -c DarwoftMarketContext -s ../pil-backend-darwoft
+```
